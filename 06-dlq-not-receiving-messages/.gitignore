@@ -1,0 +1,10 @@
+evidence/
+lab06-resources.env
+
+*.log
+.env
+.env.*
+*.pem
+*.key
+__pycache__/
+*.pyc
