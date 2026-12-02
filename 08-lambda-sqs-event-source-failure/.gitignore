@@ -1,0 +1,11 @@
+evidence/
+lab08-resources.env
+
+*.zip
+*.log
+.env
+.env.*
+*.pem
+*.key
+__pycache__/
+*.pyc
